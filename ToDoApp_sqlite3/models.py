@@ -1,4 +1,4 @@
-from database import Base
+from .database import Base
 from sqlalchemy import Column, ForeignKey,Integer,String,Boolean
 
 class Users(Base):
@@ -9,10 +9,11 @@ class Users(Base):
     username=Column(String,unique=True)
     first_name=Column(String)
     last_name=Column(String)
+    phone_number=Column(String)
     hashed_password=Column(String)
     is_active=Column(Boolean,default=True)
     role=Column(String)
-
+    phone_number=Column(String)
 
 class Todos(Base):
     __tablename__='todos'

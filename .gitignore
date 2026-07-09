@@ -12,7 +12,10 @@ ENV/
 # Local databases and data files
 *.db
 *.sqlite3
+*.db-journal
+*.sqlite3-*
 production_db.txt
+notes.txt
 
 # Environment files
 .env

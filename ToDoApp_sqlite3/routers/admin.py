@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, Path, status
 from sqlalchemy.orm import Session
 from typing import Annotated
-from models import Todos
+from ..models import Todos
 from .auth import get_current_user, get_db
 
 router = APIRouter(
